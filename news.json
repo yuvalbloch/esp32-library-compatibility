@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-11-29",
+  "kind": "release",
+  "text": "M5Unified 0.3.1 released: builds on core 4.0.0 for ESP32, ESP32-S3, ESP32-C3."
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "release",
+  "text": "M5GFX 0.3.1 released: builds on core 4.0.0 for ESP32, ESP32-S3, ESP32-C3."
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "release",
+  "text": "LovyanGFX 1.3.1 released: fails on core 4.0.0 for ESP32, ESP32-S3, ESP32-C3."
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "release",
+  "text": "EthernetESP32 1.1.0 released: builds on core 4.0.0 for ESP32, ESP32-S3, ESP32-C3."
+ },
+ {
   "date": "2026-11-28",
   "kind": "release",
   "text": "NimBLE-Arduino 2.6.0 released: builds on core 4.0.0 for ESP32, ESP32-S3, ESP32-C3."

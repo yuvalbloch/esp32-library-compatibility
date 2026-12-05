@@ -611,6 +611,14 @@
    "stars": 374,
    "versions": [
     {
+     "version": "6.0.0",
+     "examples": [
+      "examples/SimpleEncoderDemo",
+      "examples/Encoder"
+     ],
+     "deps": {}
+    },
+    {
      "version": "5.0.0",
      "examples": [
       "examples/SimpleEncoderDemo",
@@ -2024,6 +2032,14 @@
    "stars": 100,
    "versions": [
     {
+     "version": "0.14.2",
+     "examples": [
+      "examples/arduino/DS2431",
+      "examples/arduino/DallasTemperature"
+     ],
+     "deps": {}
+    },
+    {
      "version": "0.14.1",
      "examples": [
       "examples/arduino/DS2431",
@@ -3320,6 +3336,14 @@
    "stars": 202,
    "versions": [
     {
+     "version": "6.0.0",
+     "examples": [
+      "examples/Multiple-Servo-Example-Arduino",
+      "examples/AllOutputsSimultaneous"
+     ],
+     "deps": {}
+    },
+    {
      "version": "3.2.1",
      "examples": [
       "examples/Multiple-Servo-Example-Arduino",
@@ -3687,5 +3711,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T04:09:45"
+ "updated": "2026-12-05T11:50:34"
 }

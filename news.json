@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-05",
+  "kind": "release",
+  "text": "OneWireNg 0.14.2 released: tested; see the table for details."
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "release",
+  "text": "ESP32Servo 6.0.0 released: builds on core 4.0.0 for ESP32, ESP32-S3, ESP32-C3."
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "release",
+  "text": "ESP32Encoder 6.0.0 released: fails on core 4.0.0 for ESP32-C3 (builds on ESP32, ESP32-S3)."
+ },
+ {
   "date": "2026-12-03",
   "kind": "release",
   "text": "TaskScheduler 4.1.2 released: builds on core 4.0.0 for ESP32, ESP32-S3, ESP32-C3."

@@ -2293,6 +2293,14 @@
    "stars": 308,
    "versions": [
     {
+     "version": "11.2.3",
+     "examples": [
+      "examples/Inkplate10/Basic/Inkplate10_Hello_World",
+      "examples/Inkplate13SPECTRA/Basic/Inkplate13SPECTRA_Hello_World"
+     ],
+     "deps": {}
+    },
+    {
      "version": "11.2.2",
      "examples": [
       "examples/Inkplate10/Basic/Inkplate10_Hello_World",
@@ -3711,5 +3719,5 @@
    ]
   }
  ],
- "updated": "2026-12-07T13:10:54"
+ "updated": "2026-12-08T14:17:26"
 }

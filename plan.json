@@ -298,6 +298,19 @@
    "stars": 654,
    "versions": [
     {
+     "version": "3.8.2",
+     "examples": [
+      "examples/HID/hid_boot_keyboard",
+      "examples/CDC/serial_echo"
+     ],
+     "deps": {
+      "Adafruit SPIFlash": "5.1.3",
+      "MIDI Library": "5.0.2",
+      "SdFat - Adafruit Fork": "2.3.103",
+      "Adafruit NeoPixel": "1.15.6"
+     }
+    },
+    {
      "version": "3.8.1",
      "examples": [
       "examples/HID/hid_boot_keyboard",
@@ -3719,5 +3732,5 @@
    ]
   }
  ],
- "updated": "2026-12-10T18:00:32"
+ "updated": "2026-12-11T19:24:56"
 }

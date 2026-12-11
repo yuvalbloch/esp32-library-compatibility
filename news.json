@@ -1,5 +1,10 @@
 [
  {
+  "date": "2026-12-11",
+  "kind": "release",
+  "text": "Adafruit TinyUSB Library 3.8.2 released: fails on core 4.0.0 for ESP32, ESP32-C3 (builds on ESP32-S3)."
+ },
+ {
   "date": "2026-12-08",
   "kind": "release",
   "text": "InkplateLibrary 11.2.3 released: fails on core 4.0.0 for ESP32, ESP32-S3, ESP32-C3."

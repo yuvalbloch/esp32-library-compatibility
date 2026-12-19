@@ -1925,6 +1925,16 @@
    "stars": 276,
    "versions": [
     {
+     "version": "2.2.15",
+     "examples": [
+      "examples/BareMinimum/AllServices",
+      "examples/BareMinimum/RealtimeDatabase"
+     ],
+     "deps": {
+      "ESP_SSLClient": "3.1.4"
+     }
+    },
+    {
      "version": "2.2.14",
      "examples": [
       "examples/BareMinimum/AllServices",
@@ -3801,5 +3811,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T09:28:52"
+ "updated": "2026-12-19T09:06:03"
 }

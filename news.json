@@ -1,5 +1,10 @@
 [
  {
+  "date": "2026-12-28",
+  "kind": "release",
+  "text": "HomeSpan 2.1.9 released: builds on core 4.0.0 for ESP32, ESP32-S3, ESP32-C3."
+ },
+ {
   "date": "2026-12-24",
   "kind": "release",
   "text": "M5Unified 0.3.2 released: builds on core 4.0.0 for ESP32, ESP32-S3, ESP32-C3."

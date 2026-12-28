@@ -1721,6 +1721,14 @@
    "stars": 2085,
    "versions": [
     {
+     "version": "2.1.9",
+     "examples": [
+      "examples/01-SimpleLightBulb",
+      "examples/02-CeilingFanWithLights"
+     ],
+     "deps": {}
+    },
+    {
      "version": "2.1.8",
      "examples": [
       "examples/01-SimpleLightBulb",
@@ -3853,5 +3861,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T10:09:53"
+ "updated": "2026-12-28T11:17:27"
 }

@@ -18,6 +18,14 @@
    "stars": 1799,
    "versions": [
     {
+     "version": "1.3.3",
+     "examples": [
+      "examples/HowToUse/1_simple_use",
+      "examples/Advanced/ESP32DeepSleepDisplay"
+     ],
+     "deps": {}
+    },
+    {
      "version": "1.3.2",
      "examples": [
       "examples/HowToUse/1_simple_use",
@@ -83,6 +91,16 @@
    ],
    "stars": 724,
    "versions": [
+    {
+     "version": "0.3.3",
+     "examples": [
+      "examples/Basic/HowToUse",
+      "examples/Test/build_test"
+     ],
+     "deps": {
+      "M5GFX": "0.3.3"
+     }
+    },
     {
      "version": "0.3.2",
      "examples": [
@@ -418,6 +436,14 @@
    ],
    "stars": 389,
    "versions": [
+    {
+     "version": "0.3.3",
+     "examples": [
+      "examples/Basic/TFT_graphicstest_PDQ",
+      "examples/Test/build_test"
+     ],
+     "deps": {}
+    },
     {
      "version": "0.3.2",
      "examples": [
@@ -2044,6 +2070,14 @@
    ],
    "stars": 147,
    "versions": [
+    {
+     "version": "3.1.4",
+     "examples": [
+      "examples/_SoftLed/SoftBlink",
+      "examples/_Stepper/ESP32-Web"
+     ],
+     "deps": {}
+    },
     {
      "version": "3.1.3",
      "examples": [
@@ -3869,5 +3903,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T10:50:51"
+ "updated": "2026-12-30T10:38:35"
 }
